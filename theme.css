@@ -1,0 +1,13 @@
+/* Carpetopia - madder red from their logo, wool cream, indigo */
+:root{--scheme:light;--bg:#f6efe2;--bg2:#ece1cd;--card:#fffaf0;--line:rgba(80,20,18,.13);--line2:rgba(80,20,18,.26);--tx:#2e0f0e;--tx2:#54302b;--mut:#86665c;--acc:#8c1c1c;--acc2:#8c1c1c;--accTx:#fff6e6;--btn:#8c1c1c;--in:#fffaf0;--glow:rgba(140,28,28,.06);--disp:'Fraunces',serif;--dispAr:'El Messiri',sans-serif;--dispW:500;--r:4px;--rb:2px;--bqShade:linear-gradient(rgba(46,12,10,.62),rgba(46,12,10,.62))}
+html[lang=en] h1,html[lang=en] h2{letter-spacing:-.035em;line-height:1}em{font-style:italic}html[lang=ar] em{font-style:normal}
+/* a woven edge between sections */
+.marquee{background:#8c1c1c;border:0;padding:26px 0;position:relative}.marquee:before,.marquee:after{content:"";position:absolute;left:0;right:0;height:10px;background:conic-gradient(from 45deg at 50% 50%,#1f2d56 25%,#e8c98e 0 50%,#1f2d56 0 75%,#e8c98e 0) 0 0/20px 20px}.marquee:before{top:0}.marquee:after{bottom:0}
+.mq div{color:#f8e6c4;font-family:var(--disp);font-size:20px;text-transform:none;letter-spacing:0}html[lang=ar] .mq div{font-family:var(--dispAr)}.mq i{color:#e8c98e}
+.foot{background:#2e0f0e;color:#f8e6c4}.foot .brand small,.foot .soc,.foot .call{color:#e8c98e}.demo{color:#b99a86}
+.cp-r{aspect-ratio:16/9;background:#ccc}
+.cp-i{position:absolute!important;left:0;top:0;transform-origin:0 0;max-width:none;object-fit:fill!important;filter:brightness(.93) saturate(.92);box-shadow:0 0 14px 3px rgba(40,20,10,.45);z-index:1}
+.cp-c{position:absolute;z-index:2;top:16px;inset-inline-start:16px;background:#fffaf0;color:var(--tx);padding:8px 14px;font-size:14px;font-weight:600}
+.cp-g{grid-template-columns:1fr 1fr 1fr;margin-top:20px}.cp-t{grid-template-columns:repeat(3,1fr)}.cp-t button{aspect-ratio:2/3}
+@media (max-width:1000px){.cp-g{grid-template-columns:1fr}}
+@media (max-width:600px){.cp-r{aspect-ratio:1;margin:0 -18px;border-radius:0}}
